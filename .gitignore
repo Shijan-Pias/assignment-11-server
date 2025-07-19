@@ -1,0 +1,4 @@
+node_modules
+.env
+.vercel
+jwt_server.json
